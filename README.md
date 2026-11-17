@@ -1,1 +1,1 @@
-<p align='center'> mikaul </br> genderless </br> med. recognized DID sys </br> no dni ; i block freely </p>
+<p align='center'> mikaul </br> genderless </br> med. recognized DID sys </br> no dni ; i block freely <br> <a href='https://gist.github.com/webxpSYS'> pluralspace stylus codes </a> that i've made</p>
