@@ -1,1 +1,1 @@
-<p align='center'> mikaul </br> genderless </br> med. recognized DID sys </br> no dni ; i block freely <br> <a href='https://gist.github.com/webxpSYS'> pluralspace stylus codes </a> that i've made</p>
+<p align='center'> meatball </br> tmale </br> med. recognized DID sys </br> no dni ; i block freely <br> art comms open </br></br> <a href='https://www.instagram.com/glitterg0o/'>insta</a> - <a href='https://toyhou.se/glittergoo'>toyhouse</a></p>
